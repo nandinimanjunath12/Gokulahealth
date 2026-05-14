@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🐄 Milk Entry"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Cow Name -->
+        <EditText
+            android:id="@+id/etCowName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Cow Name"
+            android:inputType="text"/>
+
+        <!-- Morning Milk -->
+        <EditText
+            android:id="@+id/etMorningMilk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Morning Milk (Liters)"
+            android:inputType="numberDecimal"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Evening Milk -->
+        <EditText
+            android:id="@+id/etEveningMilk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Evening Milk (Liters)"
+            android:inputType="numberDecimal"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Save Button -->
+        <Button
+            android:id="@+id/btnSaveMilk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Milk"
+            android:layout_marginTop="20dp"/>
+
+        <!-- 👉 OPTIONAL: View Graph Button -->
+        <Button
+            android:id="@+id/btnViewGraph"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View Graph 📊"
+            android:layout_marginTop="10dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

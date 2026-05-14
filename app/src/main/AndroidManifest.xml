@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 🌐 INTERNET PERMISSION (REQUIRED FOR GEMINI API) -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+
+    <application
+        android:allowBackup="true"
+        android:label="Gokula-Health"
+        android:theme="@style/Theme.GokulaHealth">
+
+        <!-- 🏠 HOME SCREEN (LAUNCHER) -->
+        <activity
+            android:name=".HomeActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 🤖 AI ASSISTANT -->
+        <activity
+            android:name=".AiAssistantActivity"
+            android:exported="false" />
+
+        <!-- 📱 OTHER SCREENS -->
+        <activity android:name=".MainActivity" />
+        <activity android:name=".CowDetailsActivity" />
+        <activity android:name=".CowListActivity" />
+        <activity android:name=".MilkEntryActivity" />
+        <activity android:name=".MilkHistoryActivity" />
+        <activity android:name=".MilkGraphActivity" />
+        <activity android:name=".VaccinationActivity" />
+    </application>
+
+</manifest>
